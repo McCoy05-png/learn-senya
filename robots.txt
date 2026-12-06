@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mccoy05-png.github.io/learn-senya/sitemap.xml
