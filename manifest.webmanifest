@@ -1,0 +1,13 @@
+{
+  "name": "LEARN SENYA",
+  "short_name": "Learn Senya",
+  "description": "Learn and help preserve the Senya language and heritage.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6ef",
+  "theme_color": "#0b3825",
+  "icons": [
+    {"src": "assets/oma-senya.png", "sizes": "any", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
