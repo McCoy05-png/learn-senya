@@ -1,4 +1,4 @@
-const CACHE_NAME = 'learn-senya-v2';
+const CACHE_NAME = 'learn-senya-v3';
 const CORE = ['./', './index.html', './manifest.webmanifest', './assets/oma-senya.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(CORE)));
